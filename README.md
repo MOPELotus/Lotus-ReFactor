@@ -1,3 +1,7 @@
+# **`#迁移荷花云崽` 推荐迁移至 Lotus-Yunzai**
+
+建议迁移至 [Lotus-Yunzai](https://github.com/MOPELotus/Lotus-Yunzai)。由机器人主人先更新当前插件并重启后发送 `#迁移荷花云崽`，具体步骤见下文 [迁移到 Lotus-Yunzai](#迁移到-lotus-yunzai)。
+
 # **警告：使用本插件会禁用或替代部分插件的部分功能，安装即同意此条款！**
 
 # Lotus-Plugin ReFactor
