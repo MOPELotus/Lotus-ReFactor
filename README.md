@@ -2,6 +2,10 @@
 
 建议迁移至 [Lotus-Yunzai](https://github.com/MOPELotus/Lotus-Yunzai)。由机器人主人先更新当前插件并重启后发送 `#迁移荷花云崽`，具体步骤见下文 [迁移到 Lotus-Yunzai](#迁移到-lotus-yunzai)。
 
+## 维护状态
+
+本仓库（二代）目前仍保持缓更，并未停更。后续会将 Lotus-Yunzai 的部分功能迁回本仓库，但不承诺具体时间或全量回迁。
+
 # **警告：使用本插件会禁用或替代部分插件的部分功能，安装即同意此条款！**
 
 # Lotus-Plugin ReFactor
